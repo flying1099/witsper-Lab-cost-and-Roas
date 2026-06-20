@@ -363,7 +363,7 @@ export default function App() {
                   <span>首期強勢 ROAS (基準)</span>
                   <span>{baseROAS}</span>
                 </div>
-                <input type="range" min="2" max="10" step="0.1" value={baseROAS} onChange={(e) => setBaseROAS(Number(e.target.value))} className="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-[#0B1B3D]" />
+                <input type="range" min="2" max="30" step="0.1" value={baseROAS} onChange={(e) => setBaseROAS(Number(e.target.value))} className="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-[#0B1B3D]" />
               </div>
               <div className="space-y-1">
                 <div className="flex justify-between text-xs text-slate-600 font-medium">
